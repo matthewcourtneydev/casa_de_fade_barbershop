@@ -1,9 +1,9 @@
-import { ArrowUpRight } from "lucide-react";
+
 import { useLanguage } from "../../context/LanguageContext";
 import "./Services.css";
 
 const BOOKSY_URL =
-  "https://booksy.com/en-us/175045_chriss-the-barber_barber-shop_35253_rock-hill";
+  "https://booksy.com/en-us/1880335_casa-de-fades-barbershop_barber-shop_35253_rock-hill";
 
 function Services() {
   const { t } = useLanguage();
@@ -28,17 +28,12 @@ function Services() {
               <p>{t.services.intro}</p>
 
               <a
-                className="services__intro-link"
+                className="services__button"
                 href={BOOKSY_URL}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
               >
                 {t.services.availability}
-
-                <ArrowUpRight
-                  size={17}
-                  strokeWidth={1.5}
-                />
               </a>
             </div>
           </div>
@@ -54,22 +49,16 @@ function Services() {
                 className="service-offering__index"
                 aria-hidden="true"
               >
-                <span>{service.number}</span>
-
-                <span className="service-offering__index-slash">
-                  /
-                </span>
+                {service.number}
+                <span>/</span>
               </div>
 
               <div className="service-offering__content">
                 <h3>{service.name}</h3>
 
-                <div
-                  className="service-offering__keywords"
-                  aria-label={service.keywords.join(", ")}
-                >
+                <div className="service-offering__keywords">
                   {service.keywords.map((keyword, index) => (
-                    <span key={keyword}>
+                    <span key={index}>
                       {index > 0 && (
                         <span
                           className="service-offering__separator"
@@ -78,34 +67,31 @@ function Services() {
                           /
                         </span>
                       )}
-
                       {keyword}
                     </span>
                   ))}
                 </div>
-
-                <p>{service.description}</p>
               </div>
+
+              <p className="service-offering__description">
+                {service.description}
+              </p>
             </article>
           ))}
         </div>
 
-        <div className="services__booking-note">
+        <footer className="services__booking-note">
           <p>{t.services.pricingNote}</p>
 
           <a
+            className="services__button services__button--dark"
             href={BOOKSY_URL}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            <span>{t.services.booksy}</span>
-
-            <ArrowUpRight
-              size={18}
-              strokeWidth={1.4}
-            />
+            {t.services.booksy}
           </a>
-        </div>
+        </footer>
       </div>
     </section>
   );

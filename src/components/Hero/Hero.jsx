@@ -10,8 +10,10 @@ function Hero() {
       <div className="hero__image-column">
         <img
           className="hero__image"
-          src="/images/hero_image_one.png"
+          src="/images/hero_image_one.webp"
           alt={t.hero.imageAlt}
+          loading="eager"
+          fetchPriority="high"
         />
 
         <div
@@ -29,7 +31,7 @@ function Hero() {
         <div className="hero__secondary-image-wrapper">
           <img
             className="hero__secondary-image"
-            src="/images/hero_image_two.png"
+            src="/images/hero_image_two.webp"
             alt={t.hero.secondaryImageAlt}
           />
         </div>
@@ -41,18 +43,23 @@ function Hero() {
         </div>
       </div>
 
-      <img
-        className="hero__title-graphic hero__title-graphic--desktop"
-        src="/images/hero_title_desktop.png"
-        alt={t.hero.titleAlt}
-      />
+      <picture>
+        <source
+          media="(max-width: 950px)"
+          srcSet="/images/hero_title_mobile.webp"
+          width="1536"
+          height="1024"
+        />
 
-      <img
-        className="hero__title-graphic hero__title-graphic--mobile"
-        src="/images/hero_title_mobile.png"
-        alt=""
-        aria-hidden="true"
-      />
+        <img
+          className="hero__title-graphic"
+          src="/images/hero_title_desktop.webp"
+          alt={t.hero.titleAlt}
+          width="1836"
+          height="857"
+          loading="eager"
+        />
+      </picture>
 
       <div className="hero__location">
         <span>{t.hero.eyebrow}</span>

@@ -1,14 +1,11 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faFacebookF,
-  faInstagram,
-} from "@fortawesome/free-brands-svg-icons";
+import { faFacebookF, faInstagram } from "@fortawesome/free-brands-svg-icons";
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
 import "./Contact.css";
 
 const BOOKSY_URL =
-  "https://booksy.com/en-us/175045_chriss-the-barber_barber-shop_35253_rock-hill";
+  "https://booksy.com/en-us/1880335_casa-de-fades-barbershop_barber-shop_35253_rock-hill";
 
 const DIRECTIONS_URL =
   "https://www.google.com/maps/search/?api=1&query=Casa+de+Fades+Barbershop+2260+Cross+Pointe+Dr+Rock+Hill+SC+29730";
@@ -16,6 +13,8 @@ const DIRECTIONS_URL =
 const INSTAGRAM_URL = "https://www.instagram.com/casadefadesbarbershop/";
 
 const FACEBOOK_URL = "https://www.facebook.com/soycardic/";
+
+const GOODFORM_URL = "https://www.goodformwebco.com/";
 
 function ContactMap({ t }) {
   return (
@@ -234,7 +233,7 @@ function Contact() {
 
           <div className="contact__footer-socials">
             <a
-              href="https://www.instagram.com/casadefadesbarbershop/"
+              href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Casa de Fades on Instagram"
@@ -244,7 +243,7 @@ function Contact() {
             </a>
 
             <a
-              href="https://www.facebook.com/soycardic/"
+              href={FACEBOOK_URL}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Casa de Fades on Facebook"
@@ -261,6 +260,13 @@ function Contact() {
           <span className="contact__copyright">
             {t.contact.footer.copyright}
           </span>
+          <div className="contact__footer-credit">
+            <span>{t.contact.footer.websiteBy}</span>
+
+            <a href={GOODFORM_URL} target="_blank" rel="noopener">
+              Goodform Web Co.
+            </a>
+          </div>
         </footer>
       </div>
     </section>

@@ -3,16 +3,16 @@ import "./Gallery.css";
 const featuredWork = [
   {
     number: "01",
-    label: "Fade + Texture",
-    src: "/images/gallery/gallery-fade-detail.png",
-    alt: "Close-up of a finished fade and textured haircut",
+    label: "Clean Taper",
+    src: "/images/gallery/taper.webp",
+    alt: "Mid taper haircut",
     className: "gallery-card--fade",
   },
   {
     number: "02",
-    label: "Clean Finish",
-    src: "/images/gallery/gallery-curly-fade.png",
-    alt: "Finished curly haircut with a clean fade",
+    label: "Kids Cut + Detail",
+    src: "/images/gallery/kids-cut-detail.webp",
+    alt: "Child's haircut with a decorative shaved design",
     className: "gallery-card--curly",
   },
 ];
@@ -20,29 +20,29 @@ const featuredWork = [
 const supportingWork = [
   {
     number: "03",
-    label: "Beard + Detail",
-    src: "/images/gallery/gallery-beard-fade.png",
+    label: "Fade + Beard",
+    src: "/images/gallery/high-fade-beard.webp",
     alt: "Finished fade with detailed beard shaping",
     className: "gallery-card--beard",
   },
   {
     number: "04",
     label: "Cut + Shape",
-    src: "/images/gallery/gallery-red-hair.png",
-    alt: "Finished haircut with a hard part and beard detail",
+    src: "/images/gallery/high-fade.webp",
+    alt: "Finished high fade haircut",
     className: "gallery-card--red",
   },
   {
     number: "05",
     label: "In the Chair",
-    src: "/images/gallery/gallery-barber-at-work.png",
+    src: "/images/gallery/barber-at-work.webp",
     alt: "Barber working on a client's haircut",
     className: "gallery-card--chair",
   },
   {
     number: "06",
     label: "The Process",
-    src: "/images/gallery/gallery-shop-process.png",
+    src: "/images/gallery/barber-detail-work.webp",
     alt: "Barber detailing a client's haircut",
     className: "gallery-card--process",
   },
@@ -56,7 +56,7 @@ function GalleryCard({ item, featured = false }) {
       } ${item.className}`}
     >
       <div className="gallery-card__image">
-        <img src={item.src} alt={item.alt} loading="lazy" />
+        <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />
       </div>
 
       <figcaption className="gallery-card__caption">

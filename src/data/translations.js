@@ -4,11 +4,10 @@ export const translations = {
       home: "Home",
       services: "Services",
       gallery: "Gallery",
+      barbers: "Barbers",
       about: "About",
       contact: "Contact",
       book: "Book Now",
-      menu: "Menu",
-      closeMenu: "Close menu",
     },
 
     hero: {
@@ -226,6 +225,7 @@ export const translations = {
         type: "Barbershop",
         location: "Rock Hill, South Carolina",
         copyright: "© 2026 Casa de Fades",
+        websiteBy: "Website by",
       },
     },
 
@@ -240,11 +240,10 @@ export const translations = {
       home: "Inicio",
       services: "Servicios",
       gallery: "Galería",
+      barbers: "Barberos",
       about: "Nosotros",
       contact: "Contacto",
       book: "Reservar",
-      menu: "Menú",
-      closeMenu: "Cerrar menú",
     },
 
     hero: {
@@ -468,6 +467,7 @@ export const translations = {
         type: "Barbería",
         location: "Rock Hill, Carolina del Sur",
         copyright: "© 2026 Casa de Fades",
+        websiteBy: "Sitio web por",
       },
     },
 

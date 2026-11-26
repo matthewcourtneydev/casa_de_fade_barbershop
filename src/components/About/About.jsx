@@ -36,7 +36,7 @@ function About() {
           <div className="about__image-column">
             <figure className="about__image">
               <img
-                src="/images/front_door.png"
+               src="/images/front_door.webp"
                 alt={t.about.imageAlt}
                 loading="lazy"
               />

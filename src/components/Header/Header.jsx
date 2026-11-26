@@ -6,7 +6,7 @@ import { useLanguage } from "../../context/LanguageContext";
 import "./Header.css";
 
 const BOOKSY_URL =
-  "https://booksy.com/en-us/175045_chriss-the-barber_barber-shop_35253_rock-hill";
+  "https://booksy.com/en-us/1880335_casa-de-fades-barbershop_barber-shop_35253_rock-hill";
 
 const INSTAGRAM_URL = "https://www.instagram.com/casadefadesbarbershop/";
 
@@ -20,6 +20,7 @@ function Header() {
     { label: t.navigation.home, href: "#home" },
     { label: t.navigation.services, href: "#services" },
     { label: t.navigation.gallery, href: "#gallery" },
+    { label: t.navigation.barbers, href: "#barbers" },
     { label: t.navigation.about, href: "#about" },
     { label: t.navigation.contact, href: "#contact" },
   ];
@@ -37,7 +38,7 @@ function Header() {
       >
         <img
           className="site-header__logo"
-          src="/images/logo_transparent.png"
+          src="/images/logo_transparent.webp"
           alt="Casa de Fades Barbershop"
         />
       </a>
@@ -126,7 +127,7 @@ function Header() {
         </nav>
         <div className="mobile-menu__socials">
           <a
-            href="https://www.instagram.com/casadefadesbarbershop/"
+            href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Casa de Fades on Instagram"
@@ -135,7 +136,7 @@ function Header() {
           </a>
 
           <a
-            href="https://www.facebook.com/soycardic/"
+            href={FACEBOOK_URL}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Casa de Fades on Facebook"
